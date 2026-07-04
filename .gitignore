@@ -1,0 +1,9 @@
+/moodledata-conapdis/
+/config.php
+/public/theme/moove/style/custom.css
+/vendor/
+/node_modules/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
